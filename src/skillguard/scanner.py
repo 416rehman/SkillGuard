@@ -23,7 +23,7 @@ from .features import (
     serialize_skill_v3,
 )
 
-DEFAULT_HF_REPO = "416rehman/skillguard"
+DEFAULT_HF_REPO = "watchdogsrox/SkillGuard"
 DEFAULT_TIER = "fast"
 TIERS = ("fast", "wide")
 MODEL_FILES = ("skillguard_int8.onnx", "skillguard_bpe_12k_v3.json", "manifest.json")

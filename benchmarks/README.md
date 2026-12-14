@@ -6,9 +6,9 @@ Raw outputs and per-item predictions live in [results_public_competitors.json](.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="../assets/benchmark-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="../assets/benchmark-hero-light.svg">
-    <img alt="SkillGuard zero-overlap public benchmark comparison" src="../assets/benchmark-hero-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="../assets/benchmarks-overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="../assets/benchmarks-overview-light.svg">
+    <img alt="SkillGuard zero-overlap public benchmark comparison" src="../assets/benchmarks-overview-light.svg">
   </picture>
 </p>
 

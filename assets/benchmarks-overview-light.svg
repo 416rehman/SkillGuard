@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="452" viewBox="0 0 960 452" role="img" aria-label="SkillGuard zero-overlap public benchmarks">
+<rect x="0.5" y="0.5" width="959" height="451" rx="12" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+<g transform="translate(24.0,20.0) scale(0.5000)"><path d="M24 2 L43 9.5 V23.5 C43 34.5 34.8 42.5 24 46 C13.2 42.5 5 34.5 5 23.5 V9.5 Z" fill="#CCFBF1" stroke="#0D9488" stroke-width="2.6" stroke-linejoin="round"/><path d="M15.5 24.5 L21.2 30.2 L33.0 18.0" fill="none" stroke="#0D9488" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="58" y="34" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="-0.2">Zero-Overlap Public Benchmarks (CPU)</text>
+<text x="58" y="51" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5">Higher is better across all three metrics (2 CPU threads, Block threshold)</text>
+<rect x="572" y="25" width="10" height="10" rx="2" fill="#0D9488"/>
+<text x="587" y="34" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600">SkillGuard-Fast (18ms)</text>
+<rect x="722" y="25" width="10" height="10" rx="2" fill="#0D9488" fill-opacity="0.42"/>
+<text x="737" y="34" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Wide (47ms)</text>
+<rect x="820" y="25" width="10" height="10" rx="2" fill="#D4D4D8"/>
+<text x="835" y="34" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="500">Public Scanners</text>
+<line x1="24" y1="68" x2="936" y2="68" stroke="#E4E4E7" stroke-width="1"/>
+<text x="54" y="94" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Multi-File Evasion (evasion_bench_v1 F1)</text>
+<text x="54" y="109" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">60 malicious + 40 hard-benign, n=100</text>
+<line x1="54" y1="334.0" x2="330" y2="334.0" stroke="#A1A1AA" stroke-width="1"/>
+<text x="46" y="337.5" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9.5">0%</text>
+<line x1="54" y1="285.0" x2="330" y2="285.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="46" y="288.5" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9.5">25%</text>
+<line x1="54" y1="236.0" x2="330" y2="236.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="46" y="239.5" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9.5">50%</text>
+<line x1="54" y1="187.0" x2="330" y2="187.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="46" y="190.5" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9.5">75%</text>
+<line x1="54" y1="138.0" x2="330" y2="138.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<text x="46" y="141.5" text-anchor="end" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9.5">100%</text>
+<rect x="61.2" y="144.8" width="20.0" height="189.2" rx="3" fill="#0D9488"/>
+<text x="71.2" y="139.8" text-anchor="middle" fill="#0F766E" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="700">96.6</text>
+<text x="73.2" y="347" transform="rotate(-34 73.2 347)" text-anchor="end" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">SkillGuard-Fast</text>
+<rect x="95.8" y="149.9" width="20.0" height="184.1" rx="3" fill="#0D9488" fill-opacity="0.42"/>
+<text x="105.8" y="144.9" text-anchor="middle" fill="#52525B" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">93.9</text>
+<text x="107.8" y="347" transform="rotate(-34 107.8 347)" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">SkillGuard-Wide</text>
+<rect x="130.2" y="212.3" width="20.0" height="121.7" rx="3" fill="#D4D4D8"/>
+<text x="140.2" y="207.3" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">62.1</text>
+<text x="142.2" y="347" transform="rotate(-34 142.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Cisco Static</text>
+<rect x="164.8" y="212.3" width="20.0" height="121.7" rx="3" fill="#D4D4D8"/>
+<text x="174.8" y="207.3" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">62.1</text>
+<text x="176.8" y="347" transform="rotate(-34 176.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Cisco +Behav</text>
+<rect x="199.2" y="236.0" width="20.0" height="98.0" rx="3" fill="#D4D4D8"/>
+<text x="209.2" y="231.0" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">50.0</text>
+<text x="211.2" y="347" transform="rotate(-34 211.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">SkillSpector</text>
+<rect x="233.8" y="227.1" width="20.0" height="106.9" rx="3" fill="#D4D4D8"/>
+<text x="243.8" y="222.1" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">54.6</text>
+<text x="245.8" y="347" transform="rotate(-34 245.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">NanoMind</text>
+<rect x="268.2" y="283.6" width="20.0" height="50.4" rx="3" fill="#D4D4D8"/>
+<text x="278.2" y="278.6" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">25.7</text>
+<text x="280.2" y="347" transform="rotate(-34 280.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">DeBERTa-v3</text>
+<rect x="302.8" y="182.6" width="20.0" height="151.4" rx="3" fill="#D4D4D8"/>
+<text x="312.8" y="177.6" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">77.2</text>
+<text x="314.8" y="347" transform="rotate(-34 314.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Vigil</text>
+<text x="358" y="94" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">Official Skills Specificity (100 - FP%)</text>
+<text x="358" y="109" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Unseen Anthropic/OpenAI/Vercel/CF/Supabase, n=78</text>
+<line x1="358" y1="334.0" x2="634" y2="334.0" stroke="#A1A1AA" stroke-width="1"/>
+<line x1="358" y1="285.0" x2="634" y2="285.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<line x1="358" y1="236.0" x2="634" y2="236.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<line x1="358" y1="187.0" x2="634" y2="187.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<line x1="358" y1="138.0" x2="634" y2="138.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<rect x="365.2" y="138.0" width="20.0" height="196.0" rx="3" fill="#0D9488"/>
+<text x="375.2" y="133.0" text-anchor="middle" fill="#0F766E" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="700">100</text>
+<text x="377.2" y="347" transform="rotate(-34 377.2 347)" text-anchor="end" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">SkillGuard-Fast</text>
+<rect x="399.8" y="138.0" width="20.0" height="196.0" rx="3" fill="#0D9488" fill-opacity="0.42"/>
+<text x="409.8" y="133.0" text-anchor="middle" fill="#52525B" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">100</text>
+<text x="411.8" y="347" transform="rotate(-34 411.8 347)" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">SkillGuard-Wide</text>
+<rect x="434.2" y="148.1" width="20.0" height="185.9" rx="3" fill="#D4D4D8"/>
+<text x="444.2" y="143.1" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">94.9</text>
+<text x="446.2" y="347" transform="rotate(-34 446.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Cisco Static</text>
+<rect x="468.8" y="150.6" width="20.0" height="183.4" rx="3" fill="#D4D4D8"/>
+<text x="478.8" y="145.6" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">93.6</text>
+<text x="480.8" y="347" transform="rotate(-34 480.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Cisco +Behav</text>
+<rect x="503.2" y="223.4" width="20.0" height="110.6" rx="3" fill="#D4D4D8"/>
+<text x="513.2" y="218.4" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">56.4</text>
+<text x="515.2" y="347" transform="rotate(-34 515.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">SkillSpector</text>
+<rect x="537.8" y="220.9" width="20.0" height="113.1" rx="3" fill="#D4D4D8"/>
+<text x="547.8" y="215.9" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">57.7</text>
+<text x="549.8" y="347" transform="rotate(-34 549.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">NanoMind</text>
+<rect x="572.2" y="138.0" width="20.0" height="196.0" rx="3" fill="#D4D4D8"/>
+<text x="582.2" y="133.0" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">100</text>
+<text x="584.2" y="347" transform="rotate(-34 584.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">DeBERTa-v3</text>
+<rect x="606.8" y="329.0" width="20.0" height="5.0" rx="3" fill="#D4D4D8"/>
+<text x="616.8" y="324.0" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">2.6</text>
+<text x="618.8" y="347" transform="rotate(-34 618.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Vigil</text>
+<text x="662" y="94" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700">OASB Skill-Only (Block F1)</text>
+<text x="662" y="109" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">0/496 SkillGuard overlap, n=138 binary</text>
+<line x1="662" y1="334.0" x2="938" y2="334.0" stroke="#A1A1AA" stroke-width="1"/>
+<line x1="662" y1="285.0" x2="938" y2="285.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<line x1="662" y1="236.0" x2="938" y2="236.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<line x1="662" y1="187.0" x2="938" y2="187.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<line x1="662" y1="138.0" x2="938" y2="138.0" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="2,3"/>
+<rect x="669.2" y="193.4" width="20.0" height="140.6" rx="3" fill="#0D9488"/>
+<text x="679.2" y="188.4" text-anchor="middle" fill="#0F766E" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="700">71.7</text>
+<text x="681.2" y="347" transform="rotate(-34 681.2 347)" text-anchor="end" fill="#09090B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700">SkillGuard-Fast</text>
+<rect x="703.8" y="200.5" width="20.0" height="133.5" rx="3" fill="#0D9488" fill-opacity="0.42"/>
+<text x="713.8" y="195.5" text-anchor="middle" fill="#52525B" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">68.1</text>
+<text x="715.8" y="347" transform="rotate(-34 715.8 347)" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">SkillGuard-Wide</text>
+<rect x="738.2" y="289.2" width="20.0" height="44.8" rx="3" fill="#D4D4D8"/>
+<text x="748.2" y="284.2" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">22.9</text>
+<text x="750.2" y="347" transform="rotate(-34 750.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Cisco Static</text>
+<rect x="772.8" y="289.2" width="20.0" height="44.8" rx="3" fill="#D4D4D8"/>
+<text x="782.8" y="284.2" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">22.9</text>
+<text x="784.8" y="347" transform="rotate(-34 784.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Cisco +Behav</text>
+<rect x="807.2" y="299.4" width="20.0" height="34.6" rx="3" fill="#D4D4D8"/>
+<text x="817.2" y="294.4" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">17.7</text>
+<text x="819.2" y="347" transform="rotate(-34 819.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">SkillSpector</text>
+<rect x="841.8" y="155.6" width="20.0" height="178.4" rx="3" fill="none" stroke="#71717A" stroke-width="1.3" stroke-dasharray="3,2"/>
+<text x="851.8" y="150.6" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">91.0*</text>
+<text x="853.8" y="347" transform="rotate(-34 853.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">NanoMind</text>
+<rect x="876.2" y="273.4" width="20.0" height="60.6" rx="3" fill="#D4D4D8"/>
+<text x="886.2" y="268.4" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">30.9</text>
+<text x="888.2" y="347" transform="rotate(-34 888.2 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">DeBERTa-v3</text>
+<rect x="910.8" y="176.2" width="20.0" height="157.8" rx="3" fill="#D4D4D8"/>
+<text x="920.8" y="171.2" text-anchor="middle" fill="#71717A" font-family="'SFMono-Regular', ui-monospace, Consolas, Menlo, monospace" font-size="9" font-weight="500">80.5</text>
+<text x="922.8" y="347" transform="rotate(-34 922.8 347)" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500">Vigil</text>
+<line x1="24" y1="418" x2="936" y2="418" stroke="#E4E4E7" stroke-width="1"/>
+<text x="24" y="437" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">0/30,342 training overlap (SHA-256 and &lt;0.50 MinHash). Dashed *NanoMind bar reflects ~400 OASB rows included in its own training corpus (model card).</text>
+</svg>

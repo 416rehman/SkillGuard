@@ -42,10 +42,10 @@ dev = [
 skillguard = "skillguard.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/416rehman/skillguard"
-Repository = "https://github.com/416rehman/skillguard"
-"Model Weights" = "https://huggingface.co/416rehman/skillguard"
-Issues = "https://github.com/416rehman/skillguard/issues"
+Homepage = "https://github.com/416rehman/SkillGuard"
+Repository = "https://github.com/416rehman/SkillGuard"
+"Model Weights" = "https://huggingface.co/watchdogsrox/SkillGuard"
+Issues = "https://github.com/416rehman/SkillGuard/issues"
 
 [tool.setuptools.packages.find]
 where = ["src"]

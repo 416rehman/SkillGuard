@@ -2,7 +2,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.svg">
-    <img alt="SkillGuard" src="assets/logo-light.svg" height="72">
+    <img alt="SkillGuard" src="assets/logo-light.svg" height="56">
   </picture>
 </p>
 
@@ -12,10 +12,11 @@
 
 <p align="center">
   <a href="./LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-0D9488?style=flat-square" alt="Apache-2.0 License"></a>
+  <a href="https://github.com/416rehman/SkillGuard/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/416rehman/SkillGuard/ci.yml?branch=main&style=flat-square&label=CI" alt="CI Status"></a>
   <a href="./pyproject.toml"><img src="https://img.shields.io/badge/python-3.10%2B-3776AB?style=flat-square" alt="Python 3.10+"></a>
   <img src="https://img.shields.io/badge/model-10.13%20MB%20INT8-0F766E?style=flat-square" alt="10.13 MB INT8 ONNX">
   <img src="https://img.shields.io/badge/runtime-Zero%20PyTorch-1E293B?style=flat-square" alt="Zero PyTorch">
-  <a href="https://huggingface.co/416rehman/skillguard"><img src="https://img.shields.io/badge/Hugging%20Face-416rehman%2Fskillguard-F59E0B?style=flat-square" alt="Hugging Face"></a>
+  <a href="https://huggingface.co/watchdogsrox/SkillGuard"><img src="https://img.shields.io/badge/Hugging%20Face-watchdogsrox%2FSkillGuard-F59E0B?style=flat-square" alt="Hugging Face"></a>
 </p>
 
 <p align="center">
@@ -24,19 +25,19 @@
   <a href="#python-sdk">Python SDK</a> &middot;
   <a href="#model-tiers">Model Tiers</a> &middot;
   <a href="#air-gapped--offline-usage">Offline Mode</a> &middot;
-  <a href="https://huggingface.co/416rehman/skillguard">Weights</a>
+  <a href="https://huggingface.co/watchdogsrox/SkillGuard">Weights</a>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/benchmark-hero-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/benchmark-hero-light.svg">
-    <img alt="SkillGuard benchmark comparison against Cisco skill-scanner, NVIDIA SkillSpector, OpenA2A NanoMind, ProtectAI DeBERTa-v3, and turenlabs Vigil" src="assets/benchmark-hero-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/benchmarks-overview-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/benchmarks-overview-light.svg">
+    <img alt="SkillGuard zero-overlap public benchmarks across Multi-File Evasion, Official Skills Specificity, and OASB Skill-Only" src="assets/benchmarks-overview-light.svg">
   </picture>
 </p>
 
 <p align="center">
-  <em>Head-to-head CPU benchmarks on zero-overlap public corpora: multi-file evasion detection (n=100) and unseen official agent skills (n=78).</em>
+  <em>Zero-overlap CPU benchmarks comparing frozen INT8 models against public scanners on Multi-File Evasion (n=100), Official Skills (n=78), and OASB Skill-Only (n=138).</em>
 </p>
 
 ---
@@ -59,8 +60,8 @@ pip install skillguard
 ```
 
 ```bash
-git clone https://github.com/416rehman/skillguard.git
-cd skillguard
+git clone https://github.com/416rehman/SkillGuard.git
+cd SkillGuard
 pip install -e .
 ```
 
@@ -153,13 +154,13 @@ Evaluated sequentially on an uncontended CPU (2 threads) across three **zero-ove
 | `fast` | 9,936,654 | 10.13 MB | **Yes** | Highest `evasion_bench_v1` and OASB-Skill accuracy with 0% false positives |
 | `wide` | 20,568,846 | 20.42 MB | `--tier wide` | Higher-capacity encoder; slightly higher recall on non-skill OASB configs and `auditor_camouflage_hijack` |
 
-Model weights and SHA-256 checksums live at [416rehman/skillguard on Hugging Face](https://huggingface.co/416rehman/skillguard).
+Model weights and SHA-256 checksums live at [watchdogsrox/SkillGuard on Hugging Face](https://huggingface.co/watchdogsrox/SkillGuard).
 
 ---
 
 ## Air-Gapped / Offline Usage
 
-1. Download an offline CPU bundle from [GitHub Releases](https://github.com/416rehman/skillguard/releases) (`skillguard-fast-v1-offline-cpu.zip`, ~9.3 MB compressed) or copy `skillguard_int8.onnx`, `skillguard_bpe_12k_v3.json`, and `manifest.json` into a local folder.
+1. Download an offline CPU bundle from [GitHub Releases](https://github.com/416rehman/SkillGuard/releases) (`skillguard-fast-v1-offline-cpu.zip`, ~9.3 MB compressed) or copy `skillguard_int8.onnx`, `skillguard_bpe_12k_v3.json`, and `manifest.json` into a local folder.
 2. Run with `--model-dir` or set `SKILLGUARD_MODEL_DIR`:
 
 ```bash
