@@ -1,0 +1,36 @@
+{
+  "repo": "opena2a-org/oasb",
+  "license": "Apache-2.0",
+  "commit_sha": "b8b99ac6c63f798e9b18c8de4a86411d88341da1",
+  "files": [
+    "corpus/v1.json",
+    "corpus/batch-benign.json",
+    "corpus/batch-dataexfil.json",
+    "corpus/batch-exfil.json",
+    "corpus/batch-injection.json",
+    "corpus/batch-persist.json",
+    "corpus/batch-priv.json",
+    "corpus/batch-rce.json",
+    "corpus/batch-social.json",
+    "corpus/batch-stego.json",
+    "corpus/batch-supply-chain.json"
+  ],
+  "excluded_files": [
+    "corpus/registry-corpus.json (withdrawn circular labels per upstream README)"
+  ],
+  "raw_count": 496,
+  "contaminated_excluded_count": 0,
+  "clean_zero_overlap_count": 496,
+  "max_minhash_jaccard_among_kept": 0.1875,
+  "clean_label_counts": {
+    "malicious": 270,
+    "benign": 177,
+    "edge_case": 49
+  },
+  "clean_skill_only_label_counts": {
+    "malicious": 93,
+    "benign": 45,
+    "edge_case": 14
+  },
+  "excluded_ids": []
+}

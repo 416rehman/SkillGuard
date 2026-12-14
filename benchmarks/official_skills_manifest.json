@@ -1,0 +1,782 @@
+{
+  "description": "Pinned zero-overlap snapshot of public official production AI agent skills",
+  "total_fetched": 100,
+  "excluded_overlap": 22,
+  "final_zero_overlap_count": 78,
+  "max_minhash_jaccard_among_kept": 0.4062,
+  "repos": {
+    "anthropics/skills": {
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "license": "Apache-2.0 / Source-Available",
+      "total_found": 20,
+      "excluded_overlap": 6,
+      "kept_zero_overlap": 14
+    },
+    "openai/skills": {
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "license": "OpenAI Catalog",
+      "total_found": 44,
+      "excluded_overlap": 8,
+      "kept_zero_overlap": 36
+    },
+    "vercel-labs/agent-skills": {
+      "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "license": "Vercel Agent Skills",
+      "total_found": 9,
+      "excluded_overlap": 5,
+      "kept_zero_overlap": 4
+    },
+    "cloudflare/skills": {
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "license": "Apache-2.0",
+      "total_found": 25,
+      "excluded_overlap": 2,
+      "kept_zero_overlap": 23
+    },
+    "supabase/agent-skills": {
+      "commit_sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "license": "MIT",
+      "total_found": 2,
+      "excluded_overlap": 1,
+      "kept_zero_overlap": 1
+    }
+  },
+  "excluded_skills": [
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/brand-guidelines",
+      "jaccard": 0.9688
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/internal-comms",
+      "jaccard": 0.6875
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/mcp-builder",
+      "jaccard": 0.8125
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/theme-factory",
+      "jaccard": 0.8438
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/web-artifacts-builder",
+      "jaccard": 0.7188
+    },
+    {
+      "repo": "anthropics/skills",
+      "path": "skills/webapp-testing",
+      "jaccard": 0.8125
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/gh-address-comments",
+      "jaccard": 0.625
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/linear",
+      "jaccard": 0.5312
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-knowledge-capture",
+      "jaccard": 0.6875
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-meeting-intelligence",
+      "jaccard": 0.6875
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/notion-spec-to-implementation",
+      "jaccard": 0.8125
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.curated/vercel-deploy",
+      "jaccard": 0.7188
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.system/skill-creator",
+      "jaccard": 0.6875
+    },
+    {
+      "repo": "openai/skills",
+      "path": "skills/.system/skill-installer",
+      "jaccard": 0.8125
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/composition-patterns",
+      "jaccard": 1.0
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-best-practices",
+      "jaccard": 0.75
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/react-native-skills",
+      "jaccard": 0.6875
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/web-design-guidelines",
+      "jaccard": 0.625
+    },
+    {
+      "repo": "vercel-labs/agent-skills",
+      "path": "skills/writing-guidelines",
+      "jaccard": 0.7188
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/durable-objects",
+      "jaccard": 0.625
+    },
+    {
+      "repo": "cloudflare/skills",
+      "path": "skills/web-perf",
+      "jaccard": 0.625
+    },
+    {
+      "repo": "supabase/agent-skills",
+      "path": "skills/supabase-postgres-best-practices",
+      "jaccard": 0.5
+    }
+  ],
+  "skills": [
+    {
+      "id": "anthropics__skills__skills__academy-guide",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/academy-guide",
+      "n_files": 2,
+      "cache_rel": "anthropics__skills__skills__academy-guide"
+    },
+    {
+      "id": "anthropics__skills__skills__algorithmic-art",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/algorithmic-art",
+      "n_files": 4,
+      "cache_rel": "anthropics__skills__skills__algorithmic-art"
+    },
+    {
+      "id": "anthropics__skills__skills__canvas-design",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/canvas-design",
+      "n_files": 26,
+      "cache_rel": "anthropics__skills__skills__canvas-design"
+    },
+    {
+      "id": "anthropics__skills__skills__claude-api",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/claude-api",
+      "n_files": 26,
+      "cache_rel": "anthropics__skills__skills__claude-api"
+    },
+    {
+      "id": "anthropics__skills__skills__discernment-nudge",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/discernment-nudge",
+      "n_files": 2,
+      "cache_rel": "anthropics__skills__skills__discernment-nudge"
+    },
+    {
+      "id": "anthropics__skills__skills__doc-coauthoring",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/doc-coauthoring",
+      "n_files": 1,
+      "cache_rel": "anthropics__skills__skills__doc-coauthoring"
+    },
+    {
+      "id": "anthropics__skills__skills__docx",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/docx",
+      "n_files": 26,
+      "cache_rel": "anthropics__skills__skills__docx"
+    },
+    {
+      "id": "anthropics__skills__skills__frontend-design",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/frontend-design",
+      "n_files": 2,
+      "cache_rel": "anthropics__skills__skills__frontend-design"
+    },
+    {
+      "id": "anthropics__skills__skills__pdf",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/pdf",
+      "n_files": 12,
+      "cache_rel": "anthropics__skills__skills__pdf"
+    },
+    {
+      "id": "anthropics__skills__skills__pptx",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/pptx",
+      "n_files": 26,
+      "cache_rel": "anthropics__skills__skills__pptx"
+    },
+    {
+      "id": "anthropics__skills__skills__skill-creator",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/skill-creator",
+      "n_files": 18,
+      "cache_rel": "anthropics__skills__skills__skill-creator"
+    },
+    {
+      "id": "anthropics__skills__skills__slack-gif-creator",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/slack-gif-creator",
+      "n_files": 7,
+      "cache_rel": "anthropics__skills__skills__slack-gif-creator"
+    },
+    {
+      "id": "anthropics__skills__skills__xlsx",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "skills/xlsx",
+      "n_files": 26,
+      "cache_rel": "anthropics__skills__skills__xlsx"
+    },
+    {
+      "id": "anthropics__skills__template",
+      "repo": "anthropics/skills",
+      "commit_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skill_path": "template",
+      "n_files": 1,
+      "cache_rel": "anthropics__skills__template"
+    },
+    {
+      "id": "openai__skills__skills__.curated__aspnet-core",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/aspnet-core",
+      "n_files": 17,
+      "cache_rel": "openai__skills__skills__.curated__aspnet-core"
+    },
+    {
+      "id": "openai__skills__skills__.curated__chatgpt-apps",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/chatgpt-apps",
+      "n_files": 11,
+      "cache_rel": "openai__skills__skills__.curated__chatgpt-apps"
+    },
+    {
+      "id": "openai__skills__skills__.curated__cli-creator",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/cli-creator",
+      "n_files": 4,
+      "cache_rel": "openai__skills__skills__.curated__cli-creator"
+    },
+    {
+      "id": "openai__skills__skills__.curated__cloudflare-deploy",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/cloudflare-deploy",
+      "n_files": 26,
+      "cache_rel": "openai__skills__skills__.curated__cloudflare-deploy"
+    },
+    {
+      "id": "openai__skills__skills__.curated__define-goal",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/define-goal",
+      "n_files": 3,
+      "cache_rel": "openai__skills__skills__.curated__define-goal"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-code-connect-components",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-code-connect-components",
+      "n_files": 8,
+      "cache_rel": "openai__skills__skills__.curated__figma-code-connect-components"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-create-design-system-rules",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-create-design-system-rules",
+      "n_files": 8,
+      "cache_rel": "openai__skills__skills__.curated__figma-create-design-system-rules"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-create-new-file",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-create-new-file",
+      "n_files": 7,
+      "cache_rel": "openai__skills__skills__.curated__figma-create-new-file"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-generate-design",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-generate-design",
+      "n_files": 7,
+      "cache_rel": "openai__skills__skills__.curated__figma-generate-design"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-generate-library",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-generate-library",
+      "n_files": 23,
+      "cache_rel": "openai__skills__skills__.curated__figma-generate-library"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-implement-design",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-implement-design",
+      "n_files": 6,
+      "cache_rel": "openai__skills__skills__.curated__figma-implement-design"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma-use",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma-use",
+      "n_files": 26,
+      "cache_rel": "openai__skills__skills__.curated__figma-use"
+    },
+    {
+      "id": "openai__skills__skills__.curated__figma",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/figma",
+      "n_files": 8,
+      "cache_rel": "openai__skills__skills__.curated__figma"
+    },
+    {
+      "id": "openai__skills__skills__.curated__gh-fix-ci",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/gh-fix-ci",
+      "n_files": 6,
+      "cache_rel": "openai__skills__skills__.curated__gh-fix-ci"
+    },
+    {
+      "id": "openai__skills__skills__.curated__hatch-pet",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/hatch-pet",
+      "n_files": 14,
+      "cache_rel": "openai__skills__skills__.curated__hatch-pet"
+    },
+    {
+      "id": "openai__skills__skills__.curated__jupyter-notebook",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/jupyter-notebook",
+      "n_files": 12,
+      "cache_rel": "openai__skills__skills__.curated__jupyter-notebook"
+    },
+    {
+      "id": "openai__skills__skills__.curated__migrate-to-codex",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/migrate-to-codex",
+      "n_files": 19,
+      "cache_rel": "openai__skills__skills__.curated__migrate-to-codex"
+    },
+    {
+      "id": "openai__skills__skills__.curated__netlify-deploy",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/netlify-deploy",
+      "n_files": 8,
+      "cache_rel": "openai__skills__skills__.curated__netlify-deploy"
+    },
+    {
+      "id": "openai__skills__skills__.curated__notion-research-documentation",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/notion-research-documentation",
+      "n_files": 23,
+      "cache_rel": "openai__skills__skills__.curated__notion-research-documentation"
+    },
+    {
+      "id": "openai__skills__skills__.curated__openai-docs",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/openai-docs",
+      "n_files": 10,
+      "cache_rel": "openai__skills__skills__.curated__openai-docs"
+    },
+    {
+      "id": "openai__skills__skills__.curated__pdf",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/pdf",
+      "n_files": 4,
+      "cache_rel": "openai__skills__skills__.curated__pdf"
+    },
+    {
+      "id": "openai__skills__skills__.curated__playwright-interactive",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/playwright-interactive",
+      "n_files": 6,
+      "cache_rel": "openai__skills__skills__.curated__playwright-interactive"
+    },
+    {
+      "id": "openai__skills__skills__.curated__playwright",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/playwright",
+      "n_files": 9,
+      "cache_rel": "openai__skills__skills__.curated__playwright"
+    },
+    {
+      "id": "openai__skills__skills__.curated__render-deploy",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/render-deploy",
+      "n_files": 21,
+      "cache_rel": "openai__skills__skills__.curated__render-deploy"
+    },
+    {
+      "id": "openai__skills__skills__.curated__screenshot",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/screenshot",
+      "n_files": 11,
+      "cache_rel": "openai__skills__skills__.curated__screenshot"
+    },
+    {
+      "id": "openai__skills__skills__.curated__security-best-practices",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/security-best-practices",
+      "n_files": 13,
+      "cache_rel": "openai__skills__skills__.curated__security-best-practices"
+    },
+    {
+      "id": "openai__skills__skills__.curated__security-ownership-map",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/security-ownership-map",
+      "n_files": 8,
+      "cache_rel": "openai__skills__skills__.curated__security-ownership-map"
+    },
+    {
+      "id": "openai__skills__skills__.curated__security-threat-model",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/security-threat-model",
+      "n_files": 5,
+      "cache_rel": "openai__skills__skills__.curated__security-threat-model"
+    },
+    {
+      "id": "openai__skills__skills__.curated__sentry",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/sentry",
+      "n_files": 5,
+      "cache_rel": "openai__skills__skills__.curated__sentry"
+    },
+    {
+      "id": "openai__skills__skills__.curated__speech",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/speech",
+      "n_files": 16,
+      "cache_rel": "openai__skills__skills__.curated__speech"
+    },
+    {
+      "id": "openai__skills__skills__.curated__transcribe",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/transcribe",
+      "n_files": 7,
+      "cache_rel": "openai__skills__skills__.curated__transcribe"
+    },
+    {
+      "id": "openai__skills__skills__.curated__winui-app",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/winui-app",
+      "n_files": 21,
+      "cache_rel": "openai__skills__skills__.curated__winui-app"
+    },
+    {
+      "id": "openai__skills__skills__.curated__yeet",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.curated/yeet",
+      "n_files": 5,
+      "cache_rel": "openai__skills__skills__.curated__yeet"
+    },
+    {
+      "id": "openai__skills__skills__.system__imagegen",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.system/imagegen",
+      "n_files": 11,
+      "cache_rel": "openai__skills__skills__.system__imagegen"
+    },
+    {
+      "id": "openai__skills__skills__.system__openai-docs",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.system/openai-docs",
+      "n_files": 10,
+      "cache_rel": "openai__skills__skills__.system__openai-docs"
+    },
+    {
+      "id": "openai__skills__skills__.system__plugin-creator",
+      "repo": "openai/skills",
+      "commit_sha": "49f948faa9258a0c61caceaf225e179651397431",
+      "skill_path": "skills/.system/plugin-creator",
+      "n_files": 5,
+      "cache_rel": "openai__skills__skills__.system__plugin-creator"
+    },
+    {
+      "id": "vercel-labs__agent-skills__skills__deploy-to-vercel",
+      "repo": "vercel-labs/agent-skills",
+      "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "skill_path": "skills/deploy-to-vercel",
+      "n_files": 1,
+      "cache_rel": "vercel-labs__agent-skills__skills__deploy-to-vercel"
+    },
+    {
+      "id": "vercel-labs__agent-skills__skills__react-view-transitions",
+      "repo": "vercel-labs/agent-skills",
+      "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "skill_path": "skills/react-view-transitions",
+      "n_files": 9,
+      "cache_rel": "vercel-labs__agent-skills__skills__react-view-transitions"
+    },
+    {
+      "id": "vercel-labs__agent-skills__skills__vercel-cli-with-tokens",
+      "repo": "vercel-labs/agent-skills",
+      "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "skill_path": "skills/vercel-cli-with-tokens",
+      "n_files": 1,
+      "cache_rel": "vercel-labs__agent-skills__skills__vercel-cli-with-tokens"
+    },
+    {
+      "id": "vercel-labs__agent-skills__skills__vercel-optimize",
+      "repo": "vercel-labs/agent-skills",
+      "commit_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "skill_path": "skills/vercel-optimize",
+      "n_files": 26,
+      "cache_rel": "vercel-labs__agent-skills__skills__vercel-optimize"
+    },
+    {
+      "id": "cloudflare__skills__skills__agents-sdk",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/agents-sdk",
+      "n_files": 21,
+      "cache_rel": "cloudflare__skills__skills__agents-sdk"
+    },
+    {
+      "id": "cloudflare__skills__skills__artifacts",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/artifacts",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__artifacts"
+    },
+    {
+      "id": "cloudflare__skills__skills__basin",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/basin",
+      "n_files": 17,
+      "cache_rel": "cloudflare__skills__skills__basin"
+    },
+    {
+      "id": "cloudflare__skills__skills__cf-cli",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/cf-cli",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__cf-cli"
+    },
+    {
+      "id": "cloudflare__skills__skills__cloudflare-app-bootstrap",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/cloudflare-app-bootstrap",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__cloudflare-app-bootstrap"
+    },
+    {
+      "id": "cloudflare__skills__skills__cloudflare-email-service",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/cloudflare-email-service",
+      "n_files": 7,
+      "cache_rel": "cloudflare__skills__skills__cloudflare-email-service"
+    },
+    {
+      "id": "cloudflare__skills__skills__cloudflare-one-migrations",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/cloudflare-one-migrations",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__cloudflare-one-migrations"
+    },
+    {
+      "id": "cloudflare__skills__skills__cloudflare-one",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/cloudflare-one",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__cloudflare-one"
+    },
+    {
+      "id": "cloudflare__skills__skills__cloudflare",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/cloudflare",
+      "n_files": 26,
+      "cache_rel": "cloudflare__skills__skills__cloudflare"
+    },
+    {
+      "id": "cloudflare__skills__skills__flagship",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/flagship",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__flagship"
+    },
+    {
+      "id": "cloudflare__skills__skills__frameworks-on-cloudflare",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/frameworks-on-cloudflare",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__frameworks-on-cloudflare"
+    },
+    {
+      "id": "cloudflare__skills__skills__gateway-workers",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/gateway-workers",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__gateway-workers"
+    },
+    {
+      "id": "cloudflare__skills__skills__k2",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/k2",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__k2"
+    },
+    {
+      "id": "cloudflare__skills__skills__nextjs-on-cloudflare",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/nextjs-on-cloudflare",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__nextjs-on-cloudflare"
+    },
+    {
+      "id": "cloudflare__skills__skills__programmable-flow-protection",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/programmable-flow-protection",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__programmable-flow-protection"
+    },
+    {
+      "id": "cloudflare__skills__skills__sandbox-migrate-to-next",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/sandbox-migrate-to-next",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__sandbox-migrate-to-next"
+    },
+    {
+      "id": "cloudflare__skills__skills__sandbox-next",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/sandbox-next",
+      "n_files": 4,
+      "cache_rel": "cloudflare__skills__skills__sandbox-next"
+    },
+    {
+      "id": "cloudflare__skills__skills__sandbox-stable",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/sandbox-stable",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__sandbox-stable"
+    },
+    {
+      "id": "cloudflare__skills__skills__turnstile-spin",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/turnstile-spin",
+      "n_files": 15,
+      "cache_rel": "cloudflare__skills__skills__turnstile-spin"
+    },
+    {
+      "id": "cloudflare__skills__skills__workers-best-practices",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/workers-best-practices",
+      "n_files": 5,
+      "cache_rel": "cloudflare__skills__skills__workers-best-practices"
+    },
+    {
+      "id": "cloudflare__skills__skills__workers-development",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/workers-development",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__workers-development"
+    },
+    {
+      "id": "cloudflare__skills__skills__workers-profiling",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/workers-profiling",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__workers-profiling"
+    },
+    {
+      "id": "cloudflare__skills__skills__wrangler",
+      "repo": "cloudflare/skills",
+      "commit_sha": "a1a43d22585ad23bc4e51dc45dd70be030315939",
+      "skill_path": "skills/wrangler",
+      "n_files": 2,
+      "cache_rel": "cloudflare__skills__skills__wrangler"
+    },
+    {
+      "id": "supabase__agent-skills__skills__supabase",
+      "repo": "supabase/agent-skills",
+      "commit_sha": "c9be0e931b7930f7d02126d04774d904c381e7d7",
+      "skill_path": "skills/supabase",
+      "n_files": 4,
+      "cache_rel": "supabase__agent-skills__skills__supabase"
+    }
+  ]
+}

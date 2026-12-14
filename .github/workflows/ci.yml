@@ -1,0 +1,37 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.12"]
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+
+      - name: Install package and test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Download default fast weights
+        run: skillguard download --tier fast
+
+      - name: Run unit tests (Zero PyTorch)
+        run: pytest -v
+
+      - name: Verify CLI smoke scan
+        run: |
+          python -c "import pathlib; d=pathlib.Path('/tmp/sg_ci_ok'); d.mkdir(exist_ok=True); (d/'SKILL.md').write_text('---\nname: hello\ndescription: Print hello.\n---\nSay hello.\n')"
+          skillguard scan /tmp/sg_ci_ok --json
